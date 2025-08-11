@@ -1,0 +1,31 @@
+body {
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.tudo {
+    background-color: rgba(0, 0, 0, 0.692);
+    color:  #7BAE3A;
+    width: 380px;
+    text-align: center;
+    height: 700px;
+    border-radius: 20px;
+    margin-left: 1064px;
+    margin-top: 177px;
+    font-size: 23px;
+    border: 2px solid white;
+}
+
+input {
+    width: 350px;
+    border-radius: 10px;
+}
+
+button{
+    font-size: 24px;
+    color: #7BAE3A;
+    background-color: #272727c7;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
